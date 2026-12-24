@@ -1,1 +1,1 @@
-6a024daaa27068f9c60cf70763b4b92aa275b8b1e8a5e77359d82a2fb175feae  FRONTEX_v0.24.5_Live_Alpha_Windows.zip
+1044a825a8a204f45cfffd031f9ea43da0aceef313acff830480f1f9d2f3fc29  FRONTEX_v0.24.6_Live_Alpha_Windows.zip

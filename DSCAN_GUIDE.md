@@ -1,4 +1,4 @@
-# FRONTEX v0.24.5 — D-scan monitor
+# FRONTEX v0.24.6 — D-scan monitor
 
 Private development build, for owner acceptance before distribution.
 
@@ -14,6 +14,9 @@ From FRONTEX.exe, select a profile, choose Windows app or Browser and click **Co
 6. Select an NPC or pilot marker (or its directory row) to see its contact intel. Use the contact type filter, Names checkbox and FIT/zoom controls. Open **Desktop alerts**, choose **Enable Windows alerts**, then **Test alert**. No browser permission or administrator elevation is needed. If a notification is not visible, choose **Windows settings**, turn on Notifications and check Do not disturb. Windows controls delivery and sound.
 7. Select a distance filter or keep All visible ships. The filter is evaluated on reported distances; it does not configure your ship's sensors. The CLOSE/FAR and zoom controls separately change the displayed radius.
 8. Keep the launcher and the scanner open. Use **Stop monitor** when finished.
+
+## v0.24.6 — Stability update
+- Opening Desktop alerts refreshes the current connector notification state without reading the game. Replaced sessions clear earlier contacts and require a fresh monitor start. Native alert queue recovery handles failed Windows message submission.
 
 ## v0.24.5 — Compact MUD tactical layout and guided tour
 - Single status strip with threat/pilot/unknown counts, compact map and directory, desktop alert menu and collapsible history.

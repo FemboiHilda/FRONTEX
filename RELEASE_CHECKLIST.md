@@ -1,5 +1,5 @@
 # FRONTEX — release readiness checklist
-**v0.24.5 Live Alpha | December 23, 2026**
+**v0.24.6 Live Alpha | December 23, 2026**
 
 This audit distinguishes implementation from actual live game verification. Freeze new features until the acceptance checks below are complete.
 
@@ -26,9 +26,9 @@ This audit distinguishes implementation from actual live game verification. Free
 
 ## 2. Automated verification
 
-- [x] Previous full regression: 903 passes, 0 failures, 9 intentional skips (legacy mock tests excluded from live alpha).
-- [x] Personal: 314 JS + 143 Python passed. Alpha: 312 JS + 134 Python passed.
-- [x] Fresh extracted GitHub source tested independently: 312 JS passed; Python 143 collected, 134 passed and 9 skipped.
+- [x] Previous full regression: 909 passes, 0 failures, 9 intentional skips (legacy mock tests excluded from live alpha).
+- [x] Personal: 316 JS + 144 Python passed. Alpha: 314 JS + 135 Python passed.
+- [x] Fresh extracted GitHub source tested independently: 314 JS passed; Python 144 collected, 135 passed and 9 skipped.
 - [x] Alpha runtime/source separation; verify launch asset manifest and local routes.
 - [ ] Real Windows/game acceptance. Fixtures, source tests and package integrity are not real game authorization or GUI validation.
 
@@ -74,7 +74,7 @@ This audit distinguishes implementation from actual live game verification. Free
 - [ ] Confirm right to redistribute supplied game logo and background; otherwise replace with permitted/original artwork and rebuild. Check current game developer rules for companion integrations.
 - [ ] Owner decides source license. No open-source license is assumed or included.
 - [ ] Complete Windows acceptance and record tester results; resolve release blockers.
-- [ ] Draft release: tag v0.24.5-alpha, title FRONTEX v0.24.5 — Live Alpha, mark pre-release; attach only Live Alpha Windows ZIP and checksum.
+- [ ] Draft release: tag v0.24.6-alpha, title FRONTEX v0.24.6 — Live Alpha, mark pre-release; attach only Live Alpha Windows ZIP and checksum.
 - [ ] Review release text, download link, install steps and feedback instructions; invite a small group first. Public repository/release only after rights, license and acceptance decisions.
 - [ ] Collect feedback, triage issues and release patches; do not publish user profiles, logs, pairing files or workspace backups.
 
@@ -91,12 +91,12 @@ This audit distinguishes implementation from actual live game verification. Free
 
 | Test | Version | Tester / date | Outcome | Reproduction / issue |
 |---|---|---|---|---|
-| Fresh Windows install | 0.24.5 | | Pending | |
-| Full app Windows / browser | 0.24.5 | | Pending | |
-| Standalone D-scan both modes | 0.24.5 | | Pending | |
-| Native desktop notification | 0.24.5 | | Pending | |
-| Real gate transition | 0.24.5 | | Pending | |
-| Backup and profile isolation | 0.24.5 | | Pending | |
-| External tester acceptance | 0.24.5 | | Pending | |
+| Fresh Windows install | 0.24.6 | | Pending | |
+| Full app Windows / browser | 0.24.6 | | Pending | |
+| Standalone D-scan both modes | 0.24.6 | | Pending | |
+| Native desktop notification | 0.24.6 | | Pending | |
+| Real gate transition | 0.24.6 | | Pending | |
+| Backup and profile isolation | 0.24.6 | | Pending | |
+| External tester acceptance | 0.24.6 | | Pending | |
 
 **Release status: ready for private source staging; not yet verified for public distribution.**

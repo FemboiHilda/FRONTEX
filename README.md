@@ -1,8 +1,11 @@
-# FRONTEX v0.24.5 — Detachable D-scan monitor
+# FRONTEX v0.24.6 — Detachable D-scan monitor
 
 Double-click **FRONTEX.exe** after extracting the complete ZIP. See LAUNCHER_GUIDE.md for profile management, live game authorization and app/browser launch. Requires Windows x64 and Python 3.10+ with Tkinter. No terminal needed for normal use.
 
 Retained cinematic layout: supplied mining background, secondary EVE Frontier mark, generic helmet avatar with six accent presets, compact profile selector and connection card. Existing one-click verified connect and launch, optional notification-area minimize, FX shortcuts and edition-specific profile backup/recovery remain. No game reads occur just by displaying the background. Browser workspace backups remain separate.
+
+## v0.24.6 — Stability update
+- Fixed shared alert settings refresh, stale-session alert protection, native tray queue recovery, and Windows settings fallback. See RELEASE_ACCEPTANCE.md for tests and remaining Windows checks.
 
 ## v0.24.5 — Standalone D-scan launcher
 - Choose Windows app or Browser, then Connect & launch D-scan only. Opens the dedicated scanner window directly without loading the atlas.
@@ -34,6 +37,5 @@ Read ALPHA_TEST_GUIDE.md and README_FIRST.txt. Live observation only; no mock mo
 
 Ghost Protocol is detected automatically during pairing. See GHOST_DETECTION_GUIDE.md for details and manual fallback.
 
-## Release and contributor information
-
-See [release checklist](RELEASE_CHECKLIST.md) for completed features, real-game acceptance, known limitations and the post-alpha roadmap. [Publishing instructions](PUBLISHING.md) describe private repository staging. Report bugs using the provided issue template after redacting private data. No source license has been selected. This is an unofficial companion, not endorsed by EVE Frontier.
+## Release information
+See [stability changelog](CHANGELOG_v0.24.6.md), [release checklist](RELEASE_CHECKLIST.md) and [publishing notes](PUBLISHING.md). No source license has been selected. Unofficial companion.
